@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-conventional-release",
+  "version": "1.0.0",
+  "description": "Conventional Commits SemVer Bumper & Changelog CLI",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-conventional-release": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-conventional-release"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
